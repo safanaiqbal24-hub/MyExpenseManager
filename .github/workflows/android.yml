@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'MyExpenseManager_Android_Project_FIXED.zip'
+      - 'Monthly_Expense_Android_Project_v1.1.zip'
       - '.github/workflows/android.yml'
 
 jobs:
@@ -24,7 +24,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip MyExpenseManager_Android_Project_FIXED.zip -d source
+          unzip Monthly_Expense_Android_Project_v1.1.zip -d source
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
